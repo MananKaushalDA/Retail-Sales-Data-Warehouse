@@ -4,11 +4,8 @@ from sqlalchemy import create_engine, text
 from datetime import datetime
 
 # --- CONFIG ---
-USER = "dwuser"
-PASSWORD = "dwpass"
-HOST = "127.0.0.1"
-PORT = 3306
-DB = "retail_dw"
+ # you have left your user name , password , host etc on a public repo, it is susceptible to hackers, i advice you to be careful, u can add it back once changed
+
 
 conn_str = f"mysql+pymysql://{USER}:{PASSWORD}@{HOST}:{PORT}/{DB}?charset=utf8mb4"
 engine = create_engine(conn_str, echo=False)

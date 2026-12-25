@@ -4,7 +4,7 @@ from sqlalchemy import create_engine, text
 from datetime import datetime
 
 # --- CONFIG ---
- # Hi,
+#Hi,
 #While exploring this project, I noticed that the ETL configuration contains hardcoded database credentials.
 
 #This PR proposes moving the credentials to environment variables to improve security and make the project easier to configure across different environments.

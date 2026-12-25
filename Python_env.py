@@ -4,7 +4,18 @@ from sqlalchemy import create_engine, text
 from datetime import datetime
 
 # --- CONFIG ---
- # you have left your user name , password , host etc on a public repo, it is susceptible to hackers, i advice you to be careful, u can add it back once changed
+ # Hi,
+#While exploring this project, I noticed that the ETL configuration contains hardcoded database credentials.
+
+#This PR proposes moving the credentials to environment variables to improve security and make the project easier to configure across different environments.
+
+#Changes:
+
+#Removed hardcoded database credentials
+
+#Please let me know if any adjustments are needed.
+
+#Thanks for sharing this project!
 
 
 conn_str = f"mysql+pymysql://{USER}:{PASSWORD}@{HOST}:{PORT}/{DB}?charset=utf8mb4"
